@@ -80,11 +80,11 @@ developing applications that use fdk-xhe-aac.
 %{_includedir}/*
 %{_libdir}/*.so
 %{_libdir}/pkgconfig/fdk-aac.pc
-#{_libdir}/cmake/%{name}/
+%{_libdir}/cmake/fdk-aac/
 
 %files -n %{libxhe}
 %license xhe-aac/NOTICE
-#{_libdir}/libfdk-xhe-aac.%{majorxhe}*
+%{_libdir}/libfdk-xhe-aac.so.%{majorxhe}*
 
 %files -n %{devxhe}
 %doc xhe-aac/README.md
