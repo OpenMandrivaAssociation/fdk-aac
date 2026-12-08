@@ -84,7 +84,7 @@ developing applications that use fdk-xhe-aac.
 
 %files -n %{libxhe}
 %license xhe-aac/NOTICE
-%{_libdir}/libfdk-xhe-aac.%{majorxhe}*
+#{_libdir}/libfdk-xhe-aac.%{majorxhe}*
 
 %files -n %{devxhe}
 %doc xhe-aac/README.md
